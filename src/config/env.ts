@@ -1,0 +1,13 @@
+export const ENV = {
+  SUPABASE_URL: process.env.NEXT_PUBLIC_SUPABASE_URL!,
+  SUPABASE_ANON_KEY: process.env.NEXT_PUBLIC_SUPABASE_ANON_KEY!,
+  SUPABASE_SERVICE_ROLE_KEY: process.env.SUPABASE_SERVICE_ROLE_KEY!,
+  POLLINATIONS_BASE: process.env.POLLINATIONS_API_BASE || "https://gen.pollinations.ai",
+  POLLINATIONS_API_KEY: process.env.POLLINATIONS_API_KEY || "",
+  POLLINATIONS_TEXT_MODEL: process.env.POLLINATIONS_TEXT_MODEL || "openai",
+  POLLINATIONS_FALLBACK_MODEL: process.env.POLLINATIONS_TEXT_FALLBACK_MODEL || "openai-fast",
+  POLLINATIONS_IMAGE_MODEL: process.env.POLLINATIONS_IMAGE_MODEL || "flux",
+  POLLINATIONS_AUDIO_MODEL: process.env.POLLINATIONS_AUDIO_MODEL || "elevenlabs",
+  APP_URL: process.env.NEXT_PUBLIC_APP_URL || "http://localhost:3000",
+  APP_NAME: process.env.NEXT_PUBLIC_APP_NAME || "Exam Arena AI",
+} as const;
